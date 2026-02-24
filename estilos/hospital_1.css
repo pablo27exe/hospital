@@ -1,0 +1,48 @@
+#iniciarSes{
+    width: 300px;
+    padding: 20px;
+    background-color: rgb(129, 207, 235);
+    border-radius: 8px;
+    margin: 100px auto;
+    text-align: center;
+    font-family: 'Roboto';
+}
+
+button{
+    padding: 10px 20px;
+    background-color: blue;
+    color: white;
+    border: none;
+
+    cursor: pointer;
+    width: 100px;
+    height: 50px;
+    border-radius: 5px;
+    font-family: 'Roboto';
+    transition: background 0.5s ease;
+}
+
+button:hover{
+    background-color: #ff69b4
+}
+
+input{
+    border: none;
+    width: 200px;
+    height: 25px;
+    border-radius: 5px;
+    font-family: 'Roboto';
+}
+
+#Bienvenida{
+    width: 300px;
+    padding: 20px;
+    background-color: rgb(129, 207, 235);
+    border-radius: 8px;
+    margin: 100px auto;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 18px;
+    display: none;
+    font-family: 'Roboto';
+}

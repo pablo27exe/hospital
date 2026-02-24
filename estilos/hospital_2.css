@@ -1,0 +1,80 @@
+h3{
+    color: rgb(147, 20, 92);
+    font-family: 'Roboto';
+    font-size: 18px;
+}
+
+body{
+    background-color: rgb(213, 150, 224);
+    font-family: 'Roboto';
+    width: 100%;
+    max-width: 350px;
+    margin: 0 auto;
+}
+
+.proyecto{display: none;}
+
+.piso{
+    padding: 10px;
+    margin: 10px;
+    max-height: 20px;
+    width: 100%; /*Establece un tamaño fijo*/
+    height: auto;  /*CAMBIO*/
+    overflow: hidden;/*Evita que la imagen se desborde*/
+    color: rgb(161, 9, 161);
+    background-color: #c87de1;
+    display: flex; /*Alinea la imagen y el texto*/
+    align-items: center; /*Alinea el texto y la imagen verticalmente*/
+    transition: transform 0.4s ease; /*Agrega una transición suave*/
+    cursor: pointer; /*CAMBIO*/
+}
+
+.piso img{
+    height: 20px;
+    width: 20px;
+    object-fit: cover;
+    transition: transform 0.3s ease; /*Agrega una transición suave*/
+    z-index: 1;
+    margin-right: 10px;
+}
+
+.piso:hover img{
+    transform: scale(2);
+    z-index: 2;
+}
+
+.piso:hover{
+    transform: scale(1.1);
+}
+
+.piso:hover .texto{
+    transform: scale(1.2);
+    font-size: 18px;
+}
+
+.habitaciones{
+    border: 2px solid #cd3280;
+    display: none;
+    transition: transform 0.3s ease; /*Agrega una transición suave*/
+    padding: 10px; /* Agregado para espaciado interno */
+    margin-top: 10px; /* Agregado para separar del piso */
+}
+
+.habitacion{
+    display: inline-block;
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid #FF69B4;
+    cursor: pointer;
+    text-align: center; /* Centrado del texto */
+}
+
+.ocupada{
+    background-color: lightpink;
+}
+
+.Fcajas{
+    background-color: rgb(51, 166, 53);
+}
+
+.esperando{background-color: #fae698;}

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!--Inserción de CSS-->
+    <link rel="stylesheet" href="estilos/hospital_1.css">
+    <link rel="stylesheet" href="estilos/hospital_2.css">
+    <!--Inserción de JS
+    Inluye el atributo defer para que el script se ejecute después de cargar el body-->
+    <script type="text/javascript" src="codigoJavaScript/hospital_0.js"></script><!--Variables-->
+    <script type="text/javascript" src="codigoJavaScript/hospital_1.js"></script><!--HTML-->
+    <script type="text/javascript" src="codigoJavaScript/hospital_2.js"></script><!--Registro-->
+    <script type="text/javascript" src="codigoJavaScript/hospital_3.js"></script><!--Consulta-->
+    <script type="text/javascript" src="codigoJavaScript/hospital_4.js"></script><!--Caja-->
+    <script type="text/javascript" src="codigoJavaScript/hospital_5.js"></script><!--Gestión de pacientes-->
+    <script type="text/javascript" src="codigoJavaScript/hospital_6.js"></script><!--Parto-->
+    <script type="text/javascript" src="codigoJavaScript/hospital_7.js"></script><!--Recuperación-->
+    <script type="text/javascript" src="codigoJavaScript/hospital_8.js"></script><!--Bebés-->
+    <script type="text/javascript" src="codigoJavaScript/hospital_9.js"></script>
+    <title>App15 Hospital</title>
+</head>
+
+<body>
+    <h3><center>HOSPITAL MATERNAL DASC</center></h3>
+    <div id="iniciarSes">
+        <h2>Iniciar sesión</h2>
+        <input type="text"      id="idLogin"       placeholder="Login"><br><br>
+        <input type="password"  id="idContrasegna" placeholder="Contraseña"><br><br>
+        <button onclick="iniciarSesion()">Iniciar sesión</button>
+    </div>
+    <!--Sección de bienvenida -->
+    <div id="Bienvenida">
+        <p><strong>Bienvenido. </strong><span id="idNombre"></span></p>
+        <p><strong>Fecha: </strong><span id="fechaActual"></span></p>
+        <p><strong>Hora: </strong><span id="horaActual"></span></p>
+        <button onclick="ocultarBienvenida()">Iniciar</button>
+    </div>
+
+    <!--Proyecto-->
+    
+    <div id="idProyecto" class="proyecto">
+        <center>
+        <!--Piso1-->
+        <div id="piso1" class="piso" onclick="mostrarOcultar('habitaciones_piso1')">
+            <img src="imagenes/atencionCliente.jpg" alt="Ctención al Cliente">
+            Piso 1: Atención al paciente
+        </div>
+        <div id="habitaciones_piso1" class="habitaciones">
+            
+                <div id="Recepcion" class="habitacion" onclick="AtenderRecepcion()">Recepcion</div>
+                <div id="Consulta" class="habitacion" onclick="RecepcionConsulta()">Consulta Externa</div>
+                <div id="Cajas" class="habitacion" onclick="Caja()">Cajas</div>
+        </div>
+
+        <!--Piso2-->
+        <div id="piso2" class="piso" onclick="mostrarOcultar('habitaciones_piso2')">
+            <img src="imagenes/edadAdolescente.jpg" alt="Ctención al Cliente">
+            Piso 2: Embarazo adolescente
+        </div>
+        <div id="habitaciones_piso2" class="habitaciones">
+            <div id="Cama21" class="habitacion" onclick="GestionarPaciente('piso2', 'Cama21')">Cama21</div>
+            <div id="Cama22" class="habitacion" onclick="GestionarPaciente('piso2', 'Cama22')">Cama22</div>
+            <div id="Cama23" class="habitacion" onclick="GestionarPaciente('piso2', 'Cama23')">Cama23</div>
+        </div>
+
+        <!--Piso3-->
+        <div id="piso3" class="piso" onclick="mostrarOcultar('habitaciones_piso3')">
+            <img src="imagenes/edadAdulta.jpg" alt="Ctención al Cliente">
+            Piso 3: Embarazo adulto
+        </div>
+        <div id="habitaciones_piso3" class="habitaciones">
+            <div id="Cama31" class="habitacion" onclick="GestionarPaciente('piso3','Cama31')">Cama31</div>
+            <div id="Cama32" class="habitacion" onclick="GestionarPaciente('piso3','Cama32')">Cama32</div>
+            <div id="Cama33" class="habitacion" onclick="GestionarPaciente('piso3','Cama33')">Cama33</div>
+        </div>
+
+        <!--Piso4-->
+        <div id="piso4" class="piso" onclick="mostrarOcultar('habitaciones_piso4')">
+            <img src="imagenes/parto.jpg" alt="Ctención al Cliente">
+            Piso 4: Atención integral del parto
+        </div>
+        <div id="habitaciones_piso4" class="habitaciones">
+            <div id="Cama41" class="habitacion" onclick="GestionarParto('Cama41')">Cama 41</div>
+            <div id="Cama42" class="habitacion" onclick="GestionarParto('Cama42')">Cama 42</div>
+            <div id="Cama43" class="habitacion" onclick="GestionarParto('Cama43')">Cama 43</div>
+        </div>
+
+        <!--Piso5-->
+        <div id="piso5" class="piso" onclick="mostrarOcultar('habitaciones_piso5')">
+            <img src="imagenes/cuneros.jpg" alt="Ctención al Cliente">
+            Piso 5: Cuneros
+        </div>
+        <div id="habitaciones_piso5" class="habitaciones">
+            <div id="Cama51" class="habitacion" onclick="GestionarCuna('piso5','Cama51')">Cama 51</div>
+            <div id="Cama52" class="habitacion" onclick="GestionarCuna('piso5','Cama52')">Cama 52</div>
+            <div id="Cama53" class="habitacion" onclick="GestionarCuna('piso5','Cama53')">Cama 53</div>
+            <div id="Cama54" class="habitacion" onclick="GestionarCuna('piso5','Cama54')">Cama 54</div>
+            <div id="Cama55" class="habitacion" onclick="GestionarCuna('piso5','Cama55')">Cama 55</div>
+            <div id="Cama56" class="habitacion" onclick="GestionarCuna('piso5','Cama56')">Cama 56</div>
+        </div>
+
+        
+        <!--Piso6-->
+        <div id="piso6" class="piso" onclick="mostrarOcultar('habitaciones_piso6')">
+            <img src="imagenes/recuperacion.jpg" alt="Ctención al Cliente">
+            Piso 6: Recuperación
+        </div>
+        <div id="habitaciones_piso6" class="habitaciones">
+            <div id="Cama61" class="habitacion" onclick="GestionarRecup('piso5','Cama61')">Cama 61</div>
+            <div id="Cama62" class="habitacion" onclick="GestionarRecup('piso5','Cama62')">Cama 62</div>
+            <div id="Cama63" class="habitacion" onclick="GestionarRecup('piso5','Cama63')">Cama 63</div>
+            <div id="Cama64" class="habitacion" onclick="GestionarRecup('piso5','Cama64')">Cama 64</div>
+            <div id="Cama65" class="habitacion" onclick="GestionarRecup('piso5','Cama65')">Cama 65</div>
+            <div id="Cama66" class="habitacion" onclick="GestionarRecup('piso5','Cama66')">Cama 66</div>
+        </div>
+
+        <!--Información del personal-->
+        <div id="personal" class="piso" onclick="mostrarOcultar('personal-habitaciones')">
+            Información del personal
+        </div>
+        <div id="personal-habitaciones" class="habitaciones" style="display:none;">
+            <div id="Personal" class="habitacion" onclick="GestionarPersonal()">Ver actividad</div>
+            <div class="habitacion" onclick="verTodosPersonal()">Ver todo el personal</div>
+        </div>
+    </center> 
+    </div>
+</body>
+</html>
